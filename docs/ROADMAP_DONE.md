@@ -474,6 +474,37 @@ prefix cuts. See `PROVENANCE.md` prompt-budget repair for validation limits.
 
 # Track F — Frontend & UX (custom frontend era)
 
+## <a id="r3-2-3"></a>R3 piece 2.3 — Coding sessions reach ICE, and what they settle (`ice-server`)
+
+*DONE 2026-12-26* (`75ee187`, `11fc826`, `92b7447`, `1eebeec`, `db26501`). [← back to the queue](ROADMAP.md#r3)
+
+**Before.** ICE knew of a coding session only what the agent chose to tell it. A decision was noticed only in a message with one of about 40 English phrases: of twenty exchanges with thirteen that settle something, none.
+
+**Now.** `ice connect` also gives each agent a small hook or extension: what the person typed and the final answer reach ICE, by project; what the agent read or ran does not, nor a helper's words. One call on the background model says of each exchange and commit message whether something holds *from now on*. What is settled goes with every message of the project, under the person's own words.
+An older fact that a decision changed is shown as changed, with what holds instead.
+
+**Measured** ([PROVENANCE](PROVENANCE.md), 2026-12-26). 12 of 13 settling exchanges noticed (8 of 10 and 11 of 12 in two other sets). 25 of 28 changed facts marked, 2 of 65 others wrongly.
+
+**What this entry got wrong about its subject.** It was about getting the sessions in. The larger part was what ICE made of them: noticing what was settled, and not telling the old state beside the new one as if both held.
+
+**Not covered.** Every agent was tried with a stand-in model or by its engine, not in daily use. OpenCode 1 has no such door. A raw old exchange, when it is found, carries no note that it was changed.
+
+---
+
+## <a id="r3-2-2"></a>R3 piece 2.2 — Does coding memory help an agent (`ice-server`)
+
+*DONE 2026-12-26* (`cd4f10a`). [← back to the queue](ROADMAP.md#r3)
+
+**What it is.** `tests/coding`: a small shop project, twenty earlier exchanges, twelve tasks with hidden checks, nine of which need something said earlier. An agent does them in a closed box, with and without ICE.
+
+**Measured** (Codex with the local `inkling-2-mini:26b-a5b`; [PROVENANCE](PROVENANCE.md), 2026-12-26). No memory 6 of 24 right; asking ICE 34 of 36; ICE's memory put in front of the task 32 of 36, with about a third fewer tokens read; rules written by hand 24 of 24.
+
+**Decided from it.** ICE stays quiet where an agent works: the agent asks. The test also found the two faults repaired in [2.3](#r3-2-3).
+
+**What it does not show.** One small project written by us and one local model.
+
+---
+
 ## <a id="r3-2-5"></a>R3 piece 2.5 — The project's own documents (`ice-server`)
 
 *DONE 2026-12-26* (`e98f289`). [← back to the queue](ROADMAP.md#r3)

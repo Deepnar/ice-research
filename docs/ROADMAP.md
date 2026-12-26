@@ -186,8 +186,8 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     | | Piece | Size | Done when |
     |---|---|---|---|
     | 2.1 | One address for every coding agent, one command to connect them: **done 2026-12-26** ([record](ROADMAP_DONE.md#r3-2-1); Pi itself still to be tried) | M | Claude Code and Pi use the running ICE |
-    | 2.2 | A test of whether coding memory helps, made before the rest: **done 2026-12-26** (`tests/coding` in `ice-server`): no memory 6 of 24 right, asking ICE 34 of 36, rules written by hand 24 of 24 ([PROVENANCE](PROVENANCE.md), 2026-12-26) | M | the same tasks, with and without |
-    | 2.3 | Coding sessions reach ICE: **nearly done**; Claude Code, Codex and Pi, decisions noticed without fixed phrases (in `ice-server` since 2026-12-26). Left: a fact that a later decision replaced still stands beside it as current; OpenCode | M | a decision made in Claude Code is known in the next session |
+    | 2.2 | A test of whether coding memory helps, made before the rest: **done 2026-12-26** (`tests/coding` in `ice-server`): no memory 6 of 24 right, asking ICE 34 of 36, rules written by hand 24 of 24 ([record](ROADMAP_DONE.md#r3-2-2)) | M | the same tasks, with and without |
+    | 2.3 | Coding sessions reach ICE: **done 2026-12-26** ([record](ROADMAP_DONE.md#r3-2-3)): Claude Code, Codex, OpenCode and Pi; what is settled is noticed without fixed phrases, and an older fact it changed says so | M | a decision made in Claude Code is known in the next session |
     | 2.4 | More languages than Python: **done 2026-12-26**, before 2.3 because the card was busy ([record](ROADMAP_DONE.md#r3-2-4)) | L | T3 Code's map holds its own code (today 64 things) |
     | 2.5 | The project's own documents: **done 2026-12-26** ([record](ROADMAP_DONE.md#r3-2-5)) | M | a rule in `docs/` is found, and the file never changed |
     | 2.6 | Traps, and "where we stopped" | M | the next session starts with both |
