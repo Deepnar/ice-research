@@ -3517,3 +3517,15 @@ yes or no, and plant wrong ones first: a judge that accepts them says nothing. R
 **2026-12-26, R3 2.3.** A prompt was chosen by a small script of its own: 31 of 35 found. In ICE the same prompt found 24, and nothing said so. The shared model call adds one harmless-looking system sentence ("You output exactly one JSON object and nothing else."), and the small model read less carefully with it.
 
 **Rule.** Try a wording through the function that will send it, not through a copy of the request. Then compare one known case in the real store with the trial's answer for the same text.
+
+### 201. A small model said "no" to a yes-or-no question and had just written the reason for "yes"
+
+**2026-12-26, R3 2.3.** "Did this decision change that fact?" was answered *no* for all but 0 to 3 of 13 changed facts, in three wordings. The raw answers named the right topic and both states, then said false. Asked to write what was so *then*, what is so *now*, and only then one word out of three (changed, same, other), the same model found 12.
+
+**Rule.** Before giving a small model up, read its raw answers. Have it write the two things it must compare first, and choose from named outcomes instead of true or false.
+
+### 202. The task came out right, but not because of the change
+
+**2026-12-26, R3 2.3.** A note was added to an outdated fact, and the task that had failed 3 times came out right 4 times. The text the agent had been given showed why: with the note the line was longer, no longer fitted, and was left out. The note had never been read by anyone.
+
+**Rule.** After a success, open the exact input of a good run and look for the change in it. If it is not there, test it by itself: the same text, one line different.
