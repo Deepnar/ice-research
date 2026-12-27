@@ -42,8 +42,8 @@ classifier are on Hugging Face (`Deepnar/lsrep`, `Deepnar/rashomon-recall-runs`,
 Nothing below changes a paper number. Branch: `main` only. Every `src/` change still needs the maintainer's yes.
 Earlier position blocks, verbatim: [outdated/roadmap_top_history_2026-12-21.md](outdated/roadmap_top_history_2026-12-21.md).
 
-**The queue now** (R = release-and-packaging; none started; order R0 → R1 → R2 → R5 → R3 → R4, R5 waiting only for
-the split). This is the one list of next work for the
+**The queue now** (R = release-and-packaging; order R0 → R1 → R2 → R5 → R3 → R4). *27 Dec 2026:* the work is [R3](#r3), in `ice-server`: parts 1 and 2 of its table are done (1.1 to 1.10, 2.1 to 2.6).
+Next: the new ICE against the paper's ICE (5.2), as a development check, then the drawings of the app (3.1). Waiting for the maintainer: steps 4 and 4b, on or off. This is the one list of next work for the
 public repo; venue, submission and outreach plans are kept outside it. Live notes of the session in hand: `docs/SESSION.md`.
 
 - [x] <a id="r0"></a>**R0 When arXiv announces the paper** (done 2026-12-22: **arXiv:2612.34986**, public since 21 Dec) — its arXiv number goes into the README (the Papers section and the
