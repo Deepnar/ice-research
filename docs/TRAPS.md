@@ -3529,3 +3529,21 @@ yes or no, and plant wrong ones first: a judge that accepts them says nothing. R
 **2026-12-26, R3 2.3.** A note was added to an outdated fact, and the task that had failed 3 times came out right 4 times. The text the agent had been given showed why: with the note the line was longer, no longer fitted, and was left out. The note had never been read by anyone.
 
 **Rule.** After a success, open the exact input of a good run and look for the change in it. If it is not there, test it by itself: the same text, one line different.
+
+### 203. The thing under test remembered the last try
+
+**2026-12-27, R3 2.6.** A coding agent was tested with ICE six times in a row, each time in a fresh project folder and a fresh home. Five of six came out right. But the agent also writes into ICE: after one try it held "shopping_list implemented", and the next try read that. The folders were clean, the memory was not.
+
+**Rule.** When a memory is under test, it is part of what must be put back before every try. List what the subject can write to (folders, home, database), and look at the database after the first try for rows nobody expected.
+
+### 204. The instruction stood where the model never saw it
+
+**2026-12-27, R3 2.6.** "Ask once before the first change" was put into the server's instructions and into the skill's text. The agent went on not asking, 3 of 4 times, which looked like a model that does not listen. Its session file showed that neither text had been in the prompt: the program passes on tool descriptions and a skill's one-line description, and nothing else. In those two places the same sentence worked 6 of 6 times.
+
+**Rule.** Before rewording an instruction that has no effect, search the recorded prompt for it. Another program between you and the model decides what arrives.
+
+### 205. The example in an instruction was the answer to a test question
+
+**2026-12-27, R3 2.6.** A note for agents was given an example of a rule that does not show in the code. The example at hand was one from the test project, and a task of the test asks for exactly that rule. Seen before the results were read; the run was stopped.
+
+**Rule.** Examples in prompts come from a world the test does not know. After writing one, search the test's tasks and answers for its words.
