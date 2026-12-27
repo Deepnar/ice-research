@@ -1,6 +1,6 @@
 # Coding memory: what stays, what changes (R3, Coding tab)
 
-**Status: decided 2026-12-23 (section 5). Nothing here is built.** It takes the October product plan's chapter on project documents, checks it against
+**Status: decided 2026-12-23 (section 5). Built since: pieces 2.1 to 2.6 of [R3](../ROADMAP.md#r3), done 26 and 27 December; where one was built another way than written here, its record in ROADMAP_DONE says so.** It takes the October product plan's chapter on project documents, checks it against
 the code, and against how this repo itself is run.
 
 ## 1. What coding ICE does today

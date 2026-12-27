@@ -505,6 +505,21 @@ An older fact that a decision changed is shown as changed, with what holds inste
 
 ---
 
+## <a id="r3-2-6"></a>R3 piece 2.6 — Traps, and "where we stopped" (`ice-server`)
+
+*DONE 2026-12-27* (`ef565f1`). [← back to the queue](ROADMAP.md#r3)
+
+**Before.** The start of a project's session showed a goal and tasks, if the person had typed them in, and the three newest rules. On a project with twenty earlier exchanges there were no tasks and no traps, and "where did we stop?" was answered with rules.
+
+**Now.** The next session, in a chat or any connected agent, gets the last exchange as it was said, at most 250 tokens of the answer, and what was begun in any session and not finished, with the person's words of then. ICE notices what is left by itself, one short background call an exchange. The agent's "done" does not close it; a commit does, or the person.
+A rule that came out of something that went wrong is offered as a trap, with what had happened: yes or no in `/traps`. The rule holds either way.
+
+**What this entry got wrong about its subject.** The design (specs/R3_coding_memory.md) had a session note written by a model: what was asked, done, left. The last answer itself does more for whoever goes on (below), so only what is *left* is written, because it can lie many exchanges back.
+
+**Measured.** the last exchange and what is left are there when the next session starts; "finish all that is left" is done right 2 of 3 times, before 0 of 3 ([PROVENANCE](PROVENANCE.md), 2026-12-27).
+
+**From others.** Handoff Debt (arXiv 2606.02875): agents that go on with another's work take 57 to 59% fewer steps with its raw record, 20 to 44% fewer with structured notes. claude-mem writes such notes for each session (request, learned, completed, next steps). ProjectMem (arXiv 2606.12329) warns before a file that broke something is touched; the effect on finished tasks was not measured, so it is not taken yet.
+
 ## <a id="r3-2-5"></a>R3 piece 2.5 — The project's own documents (`ice-server`)
 
 *DONE 2026-12-26* (`e98f289`). [← back to the queue](ROADMAP.md#r3)

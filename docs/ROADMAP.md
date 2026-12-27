@@ -190,7 +190,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     | 2.3 | Coding sessions reach ICE: **done 2026-12-26** ([record](ROADMAP_DONE.md#r3-2-3)): Claude Code, Codex, OpenCode and Pi; what is settled is noticed without fixed phrases, and an older fact it changed says so | M | a decision made in Claude Code is known in the next session |
     | 2.4 | More languages than Python: **done 2026-12-26**, before 2.3 because the card was busy ([record](ROADMAP_DONE.md#r3-2-4)) | L | T3 Code's map holds its own code (today 64 things) |
     | 2.5 | The project's own documents: **done 2026-12-26** ([record](ROADMAP_DONE.md#r3-2-5)) | M | a rule in `docs/` is found, and the file never changed |
-    | 2.6 | Traps, and "where we stopped" | M | the next session starts with both |
+    | 2.6 | Traps, and "where we stopped": **done 2026-12-27** ([record](ROADMAP_DONE.md#r3-2-6)): the last exchange and what is left are there when the next session starts; "finish all that is left" is done right 2 of 3 times, before 0 of 3 | M | the next session starts with both |
 
     *How 2.1 fits T3 Code and Pi (read in their guides and code, 2026-12-26).*
     - **T3 Code** starts Claude Code, Codex and OpenCode with the person's own settings, so an agent connected once has ICE there too, with nothing built in T3 Code. Not tried inside it yet (3.x).
@@ -207,6 +207,11 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     ([PROVENANCE](PROVENANCE.md), 2026-12-26); an app's own chat id works at every address. Left: OpenCode. A hook does not put memory in front of the message (decided by 2.2).
 
     *Left in 2.1:* a whole run with Claude Code's own model and with OpenCode; Pi, when it is installed; ICE cannot ask the person something through the agent on this connection, since each request stands alone (needed for "add this as a trap?", 2.6). An ICE installed with Docker could not see code folders: `ice code add FOLDER`, done with 2.4.
+
+    *How 2.6 fits T3 Code and Pi.* T3 Code and Pi keep a session and can open it again (`/resume` in Pi); a **new** session starts empty in both. ICE gives a new one, in whichever agent, the end of the last, whichever agent that was. For the Coding tab (3.x): what is left as a list
+    with a tick, and a rule that looks like a trap as a small yes or no (`review_queue`, `trap`; the same waiting questions `/traps` shows today).
+
+    *Left in 2.6:* an agent is not warned when it opens a file a trap is about: files are seldom named in an exchange, and the rule already comes with a question by meaning. Within one long agent session, "the last session" can be its own earlier exchange. A real session leaves many small things open: 29 after 50 exchanges, of which 5 are shown.
 
     **Part 3. The app** (T3 Code as the base, ICE's own name and look)
 
