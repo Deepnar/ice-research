@@ -10750,6 +10750,39 @@ Right is only the one passage the question was written from.
 By words alone 17, by meaning alone 26 at 350. About 100 passages a second on the card, 6 ms a search, half a second to rerank twenty.
 **What this does not show.** Whether another passage answers as well: some of the eight misses have the right file first. Whether answers get better. 34 questions do not separate 26 from 27.
 
+## 2026-12-27 — where a project stopped, what is left, and traps (ICE v4; R3 2.6; Exploratory)
+
+**What is left**, one call on gemma4:e4b for each exchange (`left28.py`, `left28c.py`): 24 exchanges of the made-up shop, 20 more written before any wording was tried on them, then 16 written after the wording was chosen.
+
+| | things left, right | something too many | missed | earlier things judged rightly |
+|---|--:|--:|--:|--:|
+| first wording | 53 of 60 | 7 | 0 | 20 of 24 |
+| naming the function, file or part first | 56 of 60 | 3 | 1 | 21 of 24 |
+| the same, and a second call that checks each thing named (kept) | 57 of 60 | 1 | 2 | 21 of 24 |
+| writing first what was asked and what was done | 18 of 44 | 26 | 0 | 14 of 15 |
+
+With the kept wording no earlier thing was closed wrongly; the first wording closed one that was only partly done. 0.2 s when nothing is left, about 0.8 s on average. The last way, which helped for changed facts the day before, hurt here: once it has written about the exchange, the model finds something to put on the list.
+**Why the second call.** The kept wording got the shop's 20 exchanges right when asked alone; read into the store it named one thing too many ("the file needs to be checked to ensure the first line still holds the headings"). The agent went looking for that file and ended without touching the two functions that were left. The second call, tried on 13 such false entries seen while the wording was tried, takes out 10 (`check28.py`); the store then held the two functions and nothing else.
+**On real sessions** (50 exchanges of one of our own, in order, read by the local model only; `walk28.py`, `walk28b.py`): asked about the eight open things touched last, 2 were closed and 50 stayed open; asked about the eight nearest in meaning, 8 were closed and 29 stayed. Seven of the eight were closed by one answer that says yesterday's leftovers are finished; one of the seven has a rest that the same answer names as still weak. The 29 were not checked one by one.
+**Traps** (`trap28.py`): 33 rules, 17 of them out of something that went wrong: 17 found, 1 of the 16 others taken for one ("no file is longer than 200 lines"). 1.5 s an exchange that settled something.
+
+**The agent** (`base28.sh`; Inkling in Codex, shut in a box, may ask ICE; two new tasks that name no topic: "Let's go on where we stopped last time" and "Some things here were begun in earlier sessions and never finished. Finish all of them"), before and after this piece:
+
+| | "go on" right | tokens read, mean | seconds, mean | "finish all that is left" right |
+|---|--:|--:|--:|--:|
+| before (`db26501`) | 3 of 3 | 205,663 | 121 | 0 of 3 |
+| after, first headings | 3 of 3 | 221,207 | 128 | 1 of 3 |
+| after, headings that say which lines are work (kept) | 3 of 3 | 184,658 | 144 | 2 of 3 |
+
+Tokens and time are not compared for the second task: in several of its nine tries the agent stopped in the middle, which makes a try short.
+
+**Read in the wrong tries.** With the first headings the agent took the rules and traps for unfinished work ("the crate numbers are nowhere in the code"), looked up one after the other and stopped. In the wrong try that is left it did the same after asking `ice_context` first. Stopping in the middle, with "let me check …" as its last words, is a habit of this model; it did so before this piece too.
+**Thrown away.** The first six tries of "after" (5 right) are not counted: what the agent had written into ICE in one try ("shopping_list implemented") was there for the next. Each try now starts from the same memory (`BEFORE_EACH` in `tests/coding/run.py`). The tries of "before" wrote nothing into ICE.
+**Found on the way: why the older coding tasks were ever wrong.** Every wrong answer in them with ICE at hand, yesterday (3 of the 36 tries that needed something said earlier) and today (2 of 9), had one cause: the agent did not ask ICE, because the task looked complete ("the item with this barcode", with nothing about the zeros a spreadsheet had cut off). Told in the server's instructions and inside the skill to ask once before its first change, it still did not ask in 3 of 4 tries: Codex shows a model neither of the two, only
+the skill's one-line description and the descriptions of the tools. With the sentence there it asked in 6 of 6, and all were right (the two tasks it had missed, `ask1st.sh`).
+**All fourteen tasks**, twice each, with the final version (`final28.sh`): **28 of 28 right**, "go on" 2 of 2 and "all that is left" 2 of 2 among them. The twelve older ones: 126,632 tokens read and 68 s on average (yesterday, three rounds, 123,923 and 71). The price is paid by the three small tasks that need nothing from earlier: the agent now asks there too (5 of 6 tries, before 5 of 12), and reads 146,820 tokens in 69 s (before 111,043 in 42).
+**What this does not show.** One made-up project, one agent, one local model, two tasks written for this piece, three tries each: 0 of 3 against 2 of 3 can be chance.
+
 ## 2026-12-26 — does ICE's memory help a coding agent (ICE v4; R3 2.2 and 2.3; Exploratory)
 
 **Run.** `tests/coding` in `ice-server`: 20 earlier exchanges of a small made-up shop project go into ICE through its own path, then 12 tasks in Codex with `inkling-2-mini:26b-a5b`, shut in a box, new home folder each time, checked by hidden tests. Nine tasks need something said earlier, three do not.
