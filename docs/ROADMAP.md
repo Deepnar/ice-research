@@ -349,7 +349,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
       whole exchanges inside the same memory size, so evidence found at 2K, 4K, 8K and 16K decides); **who, when, and whether it was replaced** stay on it, as in step 3. Each rule is compared with the plain version, one sentence either side, and
       dropped if it does no better. Known risk: search by small pieces alone lost 4.7 points in the first 8K, so pieces add to whole exchanges and do not replace them.
       *Counted 2026-12-26 (maintainer: the exact words in place of the fact, not beside it):* six people, 150 questions, share of the needed words in the first 2K / 4K / 8K / 16K: the fact as today 36.0 / 46.1 / 57.5 / 66.5, the quote with two sentences either
-      side 43.7 / 50.1 / 60.1 / 69.2. The count favours original words, so written answers decide: 300 are ready, the judge is waited for ([PROVENANCE](PROVENANCE.md), 2026-12-26).
+      side 43.7 / 50.1 / 60.1 / 69.2. The count favours original words, so written answers decide. *Judged 2026-12-27:* 138 questions, better in 23, worse in 17: no clear gain ([PROVENANCE](PROVENANCE.md), 2026-12-27). Not built in `ice-server`; the maintainer decides.
     - *Step 4b, the model's own context together with ICE* (maintainer, 2026-12-24; to be tried when step 4 is reached, not before). **Today** every message is a new prompt: ICE's memory first, then the last messages of this sitting
       (30% of the room in a short chat, 15% in a long one; at most 40 exchanges), all of it at most 40,000 tokens however much the model can hold. **The idea:** let the model hold the chat itself, word for word and in order, as far as it
       reads well, and let ICE bring only what is not in there: other chats, and what no longer fits.
@@ -358,6 +358,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
       *To compare:* (a) today; (b) the whole chat up to a limit, ICE for the rest; (c) as b, with the memory beside the newest message instead of before the chat, so the beginning of the prompt stays the same and need not be read again
       ([C14](#c14)); nothing given twice in either. At several limits (8K, 16K, 32K, 64K where the card allows), since a local model reads a long prompt worse and slower. Counted: right answers, tokens, seconds to the first word.
       Kept only if answers do not fall. In chat with tools and coding this is already how it is: the agent holds its own context, and ICE answers when asked.
+      *Judged 2026-12-27* (b, 16K): no gain (41 questions 6 better, 2 worse; 60 real messages 18 better, 19 worse), and worse for the person who pastes long code. Built behind a switch, off, not committed; the maintainer decides. Smaller idea left from it: always keep the exchange just before whole (today shortened for 109 of 360 messages).
     - *Not worth doing:* retraining the classifier (evidence changed on at most 1 of 322 questions, CLASSIFIER_REREAD).
     - *Say which ICE it is:* the paper's is v3, frozen here; `ice-server` is newer and its README and releases say so, with its own numbers.
   - **Stage B, ICE's chat app.** Chat with streaming, model choice and branching ([F1](#f1), [B6](#b6), [F13](#f13)) · see why each memory was used and

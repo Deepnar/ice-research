@@ -10750,6 +10750,19 @@ Right is only the one passage the question was written from.
 By words alone 17, by meaning alone 26 at 350. About 100 passages a second on the card, 6 ms a search, half a second to rerank twenty.
 **What this does not show.** Whether another passage answers as well: some of the eight misses have the right file first. Whether answers get better. 34 questions do not separate 26 from 27.
 
+## 2026-12-27 — exact words in place of a fact, and the chat itself word for word: the written answers judged (ICE v4 work, on v3 stores; R3 steps 4 and 4b; Exploratory)
+
+**Run.** The answers written on 26 December by Qwen3.6 35B-A3B (local), judged once each by `nvidia/nemotron-3.5-super-vl:free`; public WildChat people only (`judge28.sh`, `judge4.py`, `hyjudge.py`, `exsum28.py`).
+
+| | questions | right / partly / wrong, today | the same, with the change | better, worse |
+|---|--:|--:|--:|--:|
+| the exact words (quote, two sentences either side) in place of the fact, 4K memory | 138 | 39 / 36 / 63 | 40 / 40 / 58 | 23, 17 (sign test p = 0.43) |
+| the chat itself word for word up to 16,000 tokens, ICE for the rest | 41 | 17 / 10 / 14 | 18 / 13 / 10 | 6, 2 |
+
+**The hybrid on 60 real messages**, both orders of the two replies shown to the judge: hybrid better 18, today better 19, no clear winner 23. DEMAND, who pastes long code and tables: today 7, hybrid 0; CIRCUIT: hybrid 6, today 1. The prompt was as large (27.8K and 28.6K tokens) and as slow (64 and 65 s).
+**Read.** Neither change shows a gain in answers (12 of the 150 are not judged yet). The count of the day before (43.7 against 36.0 of the needed words in the first 2K) favoured original words by construction, and most of it does not reach the answers. Of ten answers that went from wrong to right or back, whose beginnings were read, several differ by which lesson or story the answer picked, not by the wording of a fact.
+**What this does not show.** That either is worse: small samples, one judge that was not checked against people for this work, one answering model.
+
 ## 2026-12-27 — where a project stopped, what is left, and traps (ICE v4; R3 2.6; Exploratory)
 
 **What is left**, one call on gemma4:e4b for each exchange (`left28.py`, `left28c.py`): 24 exchanges of the made-up shop, 20 more written before any wording was tried on them, then 16 written after the wording was chosen.
