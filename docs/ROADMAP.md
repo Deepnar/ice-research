@@ -219,7 +219,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     | | Piece | Size | Done when |
     |---|---|---|---|
     | 3.1 | **Drawings of every screen, for the maintainer to choose from**, before any of it is built ([F1](#f1)) | M | one is picked |
-    | 3.2 | The base: ICE's name and look, three tabs at the top left, reaching the server | L | it opens and shows the chats |
+    | 3.2 | The base: ICE's name and look, name menu at the top left, Chat and Floe switch, reaching the server | L | it opens and shows the chats |
     | 3.3 | Chat: streaming, stop, model, branches, memories under each answer | L | it replaces the test page for the maintainer |
     | 3.4 | The message box: commands, `@`, what may be remembered, incognito, documents, a big paste as an attachment, pinning a passage ([F6](#f6)) | M | nothing needs the command line |
     | 3.5 | Memory: facts, notes, habits, the graph, what changed with undo ([F2](#f2), [F3](#f3)) | L | nothing ICE knows is out of reach |
@@ -249,6 +249,13 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     | MCP servers, skills, permission modes, browser, scheduled work, helper agents, pages drawn in an answer | 4.1: a check that a small model can really use tools, else plain chat; schedules and pages drawn in an answer for ICE Floe too. 4.2: address and time of every page kept. 4.3: research that asks what is meant first. After release: making pictures |
     | git, diffs, pull requests, worktrees, terminal, handing over between agents | 4.4: "where we stopped", traps and decisions beside the thread; the architecture page; a closing note offered at the end of a session |
     | guest links | after release, with sign-in (5.1): a shared chat never shows memory that is not in it |
+
+    *3.2, where it stands (2026-12-28; `ice-server/app`, four commits, not pushed):* T3 Code `9a958f6d` is in `app/` as its own branch `t3code`, merged, so a
+    newer version merges the same way. It starts from source and shows ICE's logo, colours, letters and the sidebar of the drawings (pointed at: out; pressed:
+    kept; pressed again: away until the mouse has left and come back). Nothing goes to T3's servers; data in `~/.ice-app`. Left out on import: the native phone
+    apps, T3's website, the code of T3's own servers. **Left in 3.2:** the name menu and the Chat and Floe switch; reaching ICE's server and showing its chats;
+    local models, own keys and subscriptions with their thinking level in one menu; the other languages' texts matched again; the command still called `t3`;
+    the desktop window. Push only after the last T3 name a person can see is gone.
 
     **Part 4. Tools, research, coding tab, terminal**
 
