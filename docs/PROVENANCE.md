@@ -10794,7 +10794,8 @@ Tokens and time are not compared for the second task: in several of its nine tri
 **Found on the way: why the older coding tasks were ever wrong.** Every wrong answer in them with ICE at hand, yesterday (3 of the 36 tries that needed something said earlier) and today (2 of 9), had one cause: the agent did not ask ICE, because the task looked complete ("the item with this barcode", with nothing about the zeros a spreadsheet had cut off). Told in the server's instructions and inside the skill to ask once before its first change, it still did not ask in 3 of 4 tries: Codex shows a model neither of the two, only
 the skill's one-line description and the descriptions of the tools. With the sentence there it asked in 6 of 6, and all were right (the two tasks it had missed, `ask1st.sh`).
 **All fourteen tasks**, twice each, with the final version (`final28.sh`): **28 of 28 right**, "go on" 2 of 2 and "all that is left" 2 of 2 among them. The twelve older ones: 126,632 tokens read and 68 s on average (yesterday, three rounds, 123,923 and 71). The price is paid by the three small tasks that need nothing from earlier: the agent now asks there too (5 of 6 tries, before 5 of 12), and reads 146,820 tokens in 69 s (before 111,043 in 42).
-**What this does not show.** One made-up project, one agent, one local model, two tasks written for this piece, three tries each: 0 of 3 against 2 of 3 can be chance.
+**What this does not show.** One made-up project, one agent, one local model, two tasks written for this piece, three tries each: 0 of 3 against 4 of 5 can be chance.
+**Tests on the pushed code** (`ef565f1`, 2026-12-28): 673 quick and 399 database tests passed; the 395 named in the commit had run before its last wording changes.
 
 ## 2026-12-26 — does ICE's memory help a coding agent (ICE v4; R3 2.2 and 2.3; Exploratory)
 

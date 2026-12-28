@@ -516,7 +516,7 @@ A rule that came out of something that went wrong is offered as a trap, with wha
 
 **What this entry got wrong about its subject.** The design (specs/R3_coding_memory.md) had a session note written by a model: what was asked, done, left. The last answer itself does more for whoever goes on (below), so only what is *left* is written, because it can lie many exchanges back.
 
-**Measured.** the last exchange and what is left are there when the next session starts; "finish all that is left" is done right 2 of 3 times, before 0 of 3 ([PROVENANCE](PROVENANCE.md), 2026-12-27).
+**Measured.** the last exchange and what is left are there when the next session starts; "finish all that is left" is done right 4 of 5 times (2 of 3, then 2 of 2 in the closing run), before 0 of 3 ([PROVENANCE](PROVENANCE.md), 2026-12-27).
 
 **From others.** Handoff Debt (arXiv 2606.02875): agents that go on with another's work take 57 to 59% fewer steps with its raw record, 20 to 44% fewer with structured notes. claude-mem writes such notes for each session (request, learned, completed, next steps). ProjectMem (arXiv 2606.12329) warns before a file that broke something is touched; the effect on finished tasks was not measured, so it is not taken yet.
 

@@ -43,7 +43,8 @@ Nothing below changes a paper number. Branch: `main` only. Every `src/` change s
 Earlier position blocks, verbatim: [outdated/roadmap_top_history_2026-12-21.md](outdated/roadmap_top_history_2026-12-21.md).
 
 **The queue now** (R = release-and-packaging; order R0 → R1 → R2 → R5 → R3 → R4). *27 Dec 2026:* the work is [R3](#r3), in `ice-server`: parts 1 and 2 of its table are done (1.1 to 1.10, 2.1 to 2.6).
-Next: the new ICE against the paper's ICE (5.2), as a development check, then the drawings of the app (3.1). Waiting for the maintainer: steps 4 and 4b, on or off. This is the one list of next work for the
+Next: the new ICE against the paper's ICE (5.2), as a development check, then the drawings of the app (3.1). Steps 4 and 4b stay off (maintainer, 28 Dec): neither showed a gain.
+Before 5.2: the Docker image built and started once from today's code; the last one is from 22 December, and 13 packages were added since. This is the one list of next work for the
 public repo; venue, submission and outreach plans are kept outside it. Live notes of the session in hand: `docs/SESSION.md`.
 
 - [x] <a id="r0"></a>**R0 When arXiv announces the paper** (done 2026-12-22: **arXiv:2612.34986**, public since 21 Dec) — its arXiv number goes into the README (the Papers section and the
@@ -190,7 +191,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     | 2.3 | Coding sessions reach ICE: **done 2026-12-26** ([record](ROADMAP_DONE.md#r3-2-3)): Claude Code, Codex, OpenCode and Pi; what is settled is noticed without fixed phrases, and an older fact it changed says so | M | a decision made in Claude Code is known in the next session |
     | 2.4 | More languages than Python: **done 2026-12-26**, before 2.3 because the card was busy ([record](ROADMAP_DONE.md#r3-2-4)) | L | T3 Code's map holds its own code (today 64 things) |
     | 2.5 | The project's own documents: **done 2026-12-26** ([record](ROADMAP_DONE.md#r3-2-5)) | M | a rule in `docs/` is found, and the file never changed |
-    | 2.6 | Traps, and "where we stopped": **done 2026-12-27** ([record](ROADMAP_DONE.md#r3-2-6)): the last exchange and what is left are there when the next session starts; "finish all that is left" is done right 2 of 3 times, before 0 of 3 | M | the next session starts with both |
+    | 2.6 | Traps, and "where we stopped": **done 2026-12-27** ([record](ROADMAP_DONE.md#r3-2-6)): the last exchange and what is left are there when the next session starts; "finish all that is left" is done right 4 of 5 times, before 0 of 3 | M | the next session starts with both |
 
     *How 2.1 fits T3 Code and Pi (read in their guides and code, 2026-12-26).*
     - **T3 Code** starts Claude Code, Codex and OpenCode with the person's own settings, so an agent connected once has ICE there too, with nothing built in T3 Code. Not tried inside it yet (3.x).
@@ -349,7 +350,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
       whole exchanges inside the same memory size, so evidence found at 2K, 4K, 8K and 16K decides); **who, when, and whether it was replaced** stay on it, as in step 3. Each rule is compared with the plain version, one sentence either side, and
       dropped if it does no better. Known risk: search by small pieces alone lost 4.7 points in the first 8K, so pieces add to whole exchanges and do not replace them.
       *Counted 2026-12-26 (maintainer: the exact words in place of the fact, not beside it):* six people, 150 questions, share of the needed words in the first 2K / 4K / 8K / 16K: the fact as today 36.0 / 46.1 / 57.5 / 66.5, the quote with two sentences either
-      side 43.7 / 50.1 / 60.1 / 69.2. The count favours original words, so written answers decide. *Judged 2026-12-27:* 138 questions, better in 23, worse in 17: no clear gain ([PROVENANCE](PROVENANCE.md), 2026-12-27). Not built in `ice-server`; the maintainer decides.
+      side 43.7 / 50.1 / 60.1 / 69.2. The count favours original words, so written answers decide. *Judged 2026-12-27:* 138 questions, better in 23, worse in 17: no clear gain ([PROVENANCE](PROVENANCE.md), 2026-12-27). **Decided 2026-12-28 (maintainer): left as it is, not built.**
     - *Step 4b, the model's own context together with ICE* (maintainer, 2026-12-24; to be tried when step 4 is reached, not before). **Today** every message is a new prompt: ICE's memory first, then the last messages of this sitting
       (30% of the room in a short chat, 15% in a long one; at most 40 exchanges), all of it at most 40,000 tokens however much the model can hold. **The idea:** let the model hold the chat itself, word for word and in order, as far as it
       reads well, and let ICE bring only what is not in there: other chats, and what no longer fits.
@@ -358,7 +359,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
       *To compare:* (a) today; (b) the whole chat up to a limit, ICE for the rest; (c) as b, with the memory beside the newest message instead of before the chat, so the beginning of the prompt stays the same and need not be read again
       ([C14](#c14)); nothing given twice in either. At several limits (8K, 16K, 32K, 64K where the card allows), since a local model reads a long prompt worse and slower. Counted: right answers, tokens, seconds to the first word.
       Kept only if answers do not fall. In chat with tools and coding this is already how it is: the agent holds its own context, and ICE answers when asked.
-      *Judged 2026-12-27* (b, 16K): no gain (41 questions 6 better, 2 worse; 60 real messages 18 better, 19 worse), and worse for the person who pastes long code. Built behind a switch, off, not committed; the maintainer decides. Smaller idea left from it: always keep the exchange just before whole (today shortened for 109 of 360 messages).
+      *Judged 2026-12-27* (b, 16K): no gain (41 questions 6 better, 2 worse; 60 real messages 18 better, 19 worse), and worse for the person who pastes long code. **Decided 2026-12-28 (maintainer): off.** The code was taken out of the working folder and is kept as a patch (`logs/ice-work-2026-12-22/hybrid4b.patch`, for `ef565f1`). Smaller idea left from it: always keep the exchange just before whole (today shortened for 109 of 360 messages).
     - *Not worth doing:* retraining the classifier (evidence changed on at most 1 of 322 questions, CLASSIFIER_REREAD).
     - *Say which ICE it is:* the paper's is v3, frozen here; `ice-server` is newer and its README and releases say so, with its own numbers.
   - **Stage B, ICE's chat app.** Chat with streaming, model choice and branching ([F1](#f1), [B6](#b6), [F13](#f13)) · see why each memory was used and
