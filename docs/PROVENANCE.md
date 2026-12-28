@@ -10756,11 +10756,11 @@ By words alone 17, by meaning alone 26 at 350. About 100 passages a second on th
 
 | | questions | right / partly / wrong, today | the same, with the change | better, worse |
 |---|--:|--:|--:|--:|
-| the exact words (quote, two sentences either side) in place of the fact, 4K memory | 138 | 39 / 36 / 63 | 40 / 40 / 58 | 23, 17 (sign test p = 0.43) |
+| the exact words (quote, two sentences either side) in place of the fact, 4K memory | 146 | 40 / 40 / 66 | 41 / 43 / 62 | 25, 20 (sign test p = 0.55) |
 | the chat itself word for word up to 16,000 tokens, ICE for the rest | 41 | 17 / 10 / 14 | 18 / 13 / 10 | 6, 2 |
 
 **The hybrid on 60 real messages**, both orders of the two replies shown to the judge: hybrid better 18, today better 19, no clear winner 23. DEMAND, who pastes long code and tables: today 7, hybrid 0; CIRCUIT: hybrid 6, today 1. The prompt was as large (27.8K and 28.6K tokens) and as slow (64 and 65 s).
-**Read.** Neither change shows a gain in answers (12 of the 150 are not judged yet). The count of the day before (43.7 against 36.0 of the needed words in the first 2K) favoured original words by construction, and most of it does not reach the answers. Of ten answers that went from wrong to right or back, whose beginnings were read, several differ by which lesson or story the answer picked, not by the wording of a fact.
+**Read.** Neither change shows a gain in answers (finished on 28 December; the judge gave no usable grade for 4 of the 150). The count of the day before (43.7 against 36.0 of the needed words in the first 2K) favoured original words by construction, and most of it does not reach the answers. Of ten answers that went from wrong to right or back, whose beginnings were read, several differ by which lesson or story the answer picked, not by the wording of a fact.
 **What this does not show.** That either is worse: small samples, one judge that was not checked against people for this work, one answering model.
 
 ## 2026-12-27 — where a project stopped, what is left, and traps (ICE v4; R3 2.6; Exploratory)

@@ -42,9 +42,9 @@ classifier are on Hugging Face (`Deepnar/lsrep`, `Deepnar/rashomon-recall-runs`,
 Nothing below changes a paper number. Branch: `main` only. Every `src/` change still needs the maintainer's yes.
 Earlier position blocks, verbatim: [outdated/roadmap_top_history_2026-12-21.md](outdated/roadmap_top_history_2026-12-21.md).
 
-**The queue now** (R = release-and-packaging; order R0 → R1 → R2 → R5 → R3 → R4). *27 Dec 2026:* the work is [R3](#r3), in `ice-server`: parts 1 and 2 of its table are done (1.1 to 1.10, 2.1 to 2.6).
-Next: the new ICE against the paper's ICE (5.2), as a development check, then the drawings of the app (3.1). Steps 4 and 4b stay off (maintainer, 28 Dec): neither showed a gain.
-Before 5.2: the Docker image built and started once from today's code; the last one is from 22 December, and 13 packages were added since. This is the one list of next work for the
+**The queue now** (R = release-and-packaging; order R0 → R1 → R2 → R5 → R3 → R4). *28 Dec 2026:* the work is [R3](#r3), in `ice-server`: parts 1 and 2 of its table are done (1.1 to 1.10, 2.1 to 2.6).
+Next: the drawings of the app (3.1), then the rest of part 3, part 4 and part 5, in the table's order; the new ICE against the paper's ICE (5.2) waits until chat with tools and the memory pieces of parts 3 and 4 are in (maintainer, 28 Dec).
+Steps 4 and 4b stay off (maintainer, 28 Dec): neither showed a gain. The Docker image was built and used from GitHub on 28 Dec. This is the one list of next work for the
 public repo; venue, submission and outreach plans are kept outside it. Live notes of the session in hand: `docs/SESSION.md`.
 
 - [x] <a id="r0"></a>**R0 When arXiv announces the paper** (done 2026-12-22: **arXiv:2612.34986**, public since 21 Dec) — its arXiv number goes into the README (the Papers section and the
@@ -201,7 +201,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     *How 2.4 fits T3 Code and Pi.* T3 Code is itself the test: its 9,548 files are in the map (64 things before, 112,754 now). Neither has a map of the code: T3 Code searches files by name, Pi's agent greps. ICE's map answers "where is this" in 0.03 s through `ice_where`, for whichever
     agent runs in them. For the Coding tab (part 3): show the place as a link that T3 Code opens in its own file view.
 
-    *Left in 2.4:* links between files in Go, Rust, Java and C# only by a name that is the only one; the whole image with `git` in it built and started once (when someone else installs it, step 6).
+    *Left in 2.4:* links between files in Go, Rust, Java and C# only by a name that is the only one. The whole image with `git` in it was built from GitHub and used on 28 Dec 2026: two chats, a text file, a scanned page, a folder of code, `ice connect codex` in a home of its own, stop and start. One fault found and fixed: a document that was being read when ICE restarted stayed half read for good; it goes on now.
 
     *For 2.3, found by 2.2 (2026-12-26):* a message can only become a decision when it holds one of about 25 English phrases ("we decided", "going with", "never touch"). Twenty exchanges of earlier sessions with nine clear rules in them gave 32 facts and **no decision**. The phrases go; the model that reads the
     exchange anyway says what was decided. And `/chats/{id}/memory` refuses an app's own chat id that `/memory/keep` takes. *Both done 2026-12-26:* 12 of the 13 exchanges that settle something are now noticed, 0.8 s each
@@ -230,6 +230,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
 
     *For 3.1 and 4.5 (maintainer, 2026-12-26).* The look starts from T3 Code and the maintainer's own presentation app, with ICE's own colours. Before drawing, study with screenshots how the Claude Code app and the Codex app work; for 4.5 their two terminal programs, as a mixture with Pi's.
     *Open question, 2026-12-26:* a real desktop app after all? T3 Code already has one (`apps/desktop`, Electron). It would be the window and the installer; the database and the server stay a program of their own beside it, so nothing needs to be packed into the app. Decided before 3.2.
+    *Decided 2026-12-28 (maintainer).* The three ways in are split as in the Codex app: the name at the top left opens a menu with ICE and ICE Code, and inside ICE a switch at the top says Chat or Agent. Chat and Agent take the clean look of the maintainer's presentation app; ICE Code takes T3 Code's screens. Name, logo and colours are ICE's own (T3 Code's licence covers its code, not its name and marks). Five whole designs are drawn, each with its own logo; one is picked, or parts of several.
 
     **Part 4. Tools, research, coding tab, terminal**
 
@@ -254,7 +255,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     | | Piece | Size | Done when |
     |---|---|---|---|
     | 5.1 | Sign-in, a database for each person, safe use from another device | L | two people, and neither can see the other |
-    | 5.2 | LSREP's three calls, a `lite` run | M | the score beside the paper's |
+    | 5.2 | LSREP's three calls, a `lite` run; the small ends left from parts 1 and 2 (a decision made in a version of a chat that was left still counts for its project; whole runs with Claude Code's own model and OpenCode; a trap shown when its file is opened) | M | the score beside the paper's |
     | 5.3 | Old failing tests cleared; Windows tried; uninstall that asks about the memories | M | a clean run |
     | 5.0 | The same check, once, over what was built before this rule: imports (1.1), the graph (1.2), memory for other agents, background hours, documents, notes and bookmarks | M | each has its three answers written down, and what was found is fixed |
     | 5.4 | Someone else installs it, then the first release | M | they come back the next day and it remembers |
@@ -350,7 +351,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
       whole exchanges inside the same memory size, so evidence found at 2K, 4K, 8K and 16K decides); **who, when, and whether it was replaced** stay on it, as in step 3. Each rule is compared with the plain version, one sentence either side, and
       dropped if it does no better. Known risk: search by small pieces alone lost 4.7 points in the first 8K, so pieces add to whole exchanges and do not replace them.
       *Counted 2026-12-26 (maintainer: the exact words in place of the fact, not beside it):* six people, 150 questions, share of the needed words in the first 2K / 4K / 8K / 16K: the fact as today 36.0 / 46.1 / 57.5 / 66.5, the quote with two sentences either
-      side 43.7 / 50.1 / 60.1 / 69.2. The count favours original words, so written answers decide. *Judged 2026-12-27:* 138 questions, better in 23, worse in 17: no clear gain ([PROVENANCE](PROVENANCE.md), 2026-12-27). **Decided 2026-12-28 (maintainer): left as it is, not built.**
+      side 43.7 / 50.1 / 60.1 / 69.2. The count favours original words, so written answers decide. *Judged 2026-12-27:* 146 questions, better in 25, worse in 20: no clear gain ([PROVENANCE](PROVENANCE.md), 2026-12-27). **Decided 2026-12-28 (maintainer): left as it is, not built.**
     - *Step 4b, the model's own context together with ICE* (maintainer, 2026-12-24; to be tried when step 4 is reached, not before). **Today** every message is a new prompt: ICE's memory first, then the last messages of this sitting
       (30% of the room in a short chat, 15% in a long one; at most 40 exchanges), all of it at most 40,000 tokens however much the model can hold. **The idea:** let the model hold the chat itself, word for word and in order, as far as it
       reads well, and let ICE bring only what is not in there: other chats, and what no longer fits.
