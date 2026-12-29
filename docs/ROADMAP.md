@@ -487,6 +487,9 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
   memory stores and snapshots under `logs/` (about 50 GB), the trial databases, and the store copies kept for
   replays. Each deletion with the maintainer's yes, item by item, logged in [CLEANUP.md](CLEANUP.md) first so it
   can be found later. The run records already published on Hugging Face are the lasting copy.
+  **Widened 2026-12-29:** the same pass takes the local models no longer used, the caches and old images, and a list
+  of everything that runs in the background, each switched off or kept by the maintainer's word. The list comes
+  first and can be made before the papers; what a published number or a planned re-run needs stays until then.
 
 **Maybe runs** — not planned and promised nowhere; kept so they are not forgotten if time or compute turns up:
 LongMemEval's other 400 questions (ours: 100 of 500); BEAM's other conversations; long context at the full
