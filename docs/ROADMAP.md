@@ -265,7 +265,7 @@ public repo; venue, submission and outreach plans are kept outside it. Live note
     | 4.2 | Web search and page reading, permission for each tool, what is kept from a tool ([F7](#f7)) | M | a web page can neither start an action nor become a fact about the person |
     | 4.3 | Deep research ([F8](#f8)) | M | a report with sources that hold up |
     | 4.4 | The Coding tab: ICE in every agent, projects tied, coding memory shown | L | the same memory in Chat and Coding |
-    | 4.5 | The terminal app, on Pi's library | L | as good to use as Claude Code |
+    | 4.5 | An own terminal app: **dropped 2026-12-29**. ICE already works inside Claude Code, Codex, OpenCode and Pi (2.1, 2.3), and ICE Code has a terminal panel | | |
 
     *Rules for parts 2 and 4 (maintainer, 2026-12-24).*
     - **ICE is quiet wherever an agent works.** Only the plain chat gets memory put into every prompt. In chat with tools and in coding, ICE gives memory when the model asks for it, or at the few moments where giving it unasked was measured
